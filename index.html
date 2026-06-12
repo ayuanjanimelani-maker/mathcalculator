@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalkulator Matematika</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MathJS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+
+    <!-- Algebrite -->
+    <script src="https://cdn.jsdelivr.net/npm/algebrite@1.4.0/dist/algebrite.bundle-for-browser.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Kalkulator Matematika</h1>
+    <p>Nilai Fungsi • Limit • Turunan • Integral</p>
+</header>
+
+<div class="container">
+
+    <!-- MENU -->
+    <div class="menu">
+        <button onclick="showTab('fungsi')">Nilai Fungsi</button>
+        <button onclick="showTab('limit')">Limit</button>
+        <button onclick="showTab('turunan')">Turunan</button>
+        <button onclick="showTab('integral')">Integral</button>
+        <button onclick="showTab('profil')">Profil</button>
+    </div>
+
+    <!-- NILAI FUNGSI -->
+    <div class="card tab active" id="fungsi">
+
+        <h2>Nilai Fungsi</h2>
+
+        <input type="text" id="fungsiInput"
+            placeholder="Contoh: x^2 + 3*x - 5">
+
+        <input type="number" id="fungsiX"
+            placeholder="Nilai x">
+
+        <button onclick="hitungFungsi()">
+            Hitung
+        </button>
+
+        <div id="hasilFungsi" class="hasil"></div>
+
+    </div>
+
+    <!-- LIMIT -->
+    <div class="card tab" id="limit">
+
+        <h2>Limit</h2>
+
+        <input type="text" id="limitInput"
+            placeholder="Contoh: (x^2-1)/(x-1)">
+
+        <input type="number" id="limitX"
+            placeholder="Menuju x =">
+
+        <button onclick="hitungLimit()">
+            Hitung
+        </button>
+
+        <div id="hasilLimit" class="hasil"></div>
+
+    </div>
+
+    <!-- TURUNAN -->
+    <div class="card tab" id="turunan">
+
+        <h2>Turunan</h2>
+
+        <input type="text" id="turunanInput"
+            placeholder="Contoh: x^3 + 2*x">
+
+        <button onclick="hitungTurunan()">
+            Hitung
+        </button>
+
+        <div id="hasilTurunan" class="hasil"></div>
+
+    </div>
+
+    <!-- INTEGRAL -->
+    <div class="card tab" id="integral">
+
+        <h2>Integral</h2>
+
+        <input type="text" id="integralInput"
+            placeholder="Contoh: x^2 + 3*x">
+
+        <button onclick="hitungIntegral()">
+            Hitung
+        </button>
+
+        <div id="hasilIntegral" class="hasil"></div>
+
+    </div>
+
+    <!-- PROFIL -->
+    <div class="card tab" id="profil">
+
+        <h2>Profil Pembuat</h2>
+
+        <div class="profil">
+            <p><b>Nama :</b> Melani Ayu Anjani</p>
+            <p><b>NPM :</b> 202557201010</p>
+            <p><b>Jurusan :</b> Sistem Informasi</p>
+            <p><b>Fakultas :</b> Teknik</p>
+            <p><b>Universitas :</b> Universitas Musamus</p>
+            <p><b>Dosen Pengampu :</b><br>
+                Dr. Kamariah, S.Pd., M.Pd.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

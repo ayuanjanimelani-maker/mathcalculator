@@ -1,0 +1,248 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+    radial-gradient(circle at top,#2d1b69 0%,#1a1b5e 35%,#0b1026 100%);
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:50px 20px 30px;
+}
+
+header h1{
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.4rem;
+    color:#d8d4fe;
+    margin-bottom:10px;
+}
+
+.subjudul{
+    color:#c4b5fd;
+    font-size:1.2rem;
+}
+
+.math-icons{
+    text-align:center;
+    font-size:3rem;
+    color:#c4b5fd;
+    margin-top:25px;
+    letter-spacing:10px;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding-bottom:50px;
+}
+
+/* MENU */
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+.menu button{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    color:white;
+    padding:12px 20px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.menu button:hover{
+    background:#7c3aed;
+    transform:translateY(-3px);
+}
+
+/* CARD */
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:30px;
+    padding:35px;
+
+    box-shadow:
+    0 10px 40px rgba(139,92,246,.25);
+}
+
+.card h2{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:white;
+}
+
+/* LABEL */
+
+label{
+    display:block;
+    margin-bottom:10px;
+    margin-top:15px;
+    font-size:1.1rem;
+    font-weight:600;
+}
+
+/* INPUT */
+
+input,
+select{
+    width:100%;
+    padding:18px;
+    border:none;
+    outline:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+    font-size:16px;
+
+    margin-bottom:15px;
+}
+
+input::placeholder{
+    color:rgba(255,255,255,.6);
+}
+
+input:focus{
+    box-shadow:0 0 15px rgba(139,92,246,.4);
+}
+
+/* BUTTON HITUNG */
+
+.card button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #6d5dfc,
+        #8b5cf6
+    );
+
+    color:white;
+    font-size:1.2rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 30px rgba(139,92,246,.4);
+}
+
+.card button:hover{
+    transform:translateY(-3px);
+}
+
+/* HASIL */
+
+.hasil{
+    margin-top:25px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    line-height:1.8;
+
+    color:white;
+}
+
+/* PROFIL */
+
+.profil{
+    line-height:2;
+    font-size:17px;
+}
+
+.profil p{
+    margin-bottom:10px;
+}
+
+/* TAB */
+
+.tab{
+    display:none;
+}
+
+.active{
+    display:block;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b1026;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#7c3aed;
+    border-radius:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.8rem;
+    }
+
+    header p{
+        font-size:1.1rem;
+    }
+
+    .math-icons{
+        font-size:2.2rem;
+    }
+
+    .menu button{
+        width:100%;
+    }
+
+    .card{
+        padding:25px;
+        border-radius:25px;
+    }
+
+    .card h2{
+        font-size:1.6rem;
+    }
+}
